@@ -1,0 +1,9 @@
+name: My First Workflow Template
+on:
+  workflow_dispatch:
+jobs:
+  my-first-job:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Hello Worled
+      run: echo "Hello World"
