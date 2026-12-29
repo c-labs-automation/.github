@@ -1,0 +1,9 @@
+name: Some Other Workflow
+on:
+  workflow_dispatch:
+jobs:
+  some-other-job:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Run Some Other Step
+      run: echo "Running some other step"
